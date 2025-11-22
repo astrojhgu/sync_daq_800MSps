@@ -1,0 +1,17 @@
+{
+  "name": "daq_sys",
+  "type": "HOST",
+  "platform": "platform",
+  "domain": "freertos_psu_cortexa53_0",
+  "cpuInstance": "psu_cortexa53_0",
+  "cpuType": "cortex-a53",
+  "os": "freertos",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": []
+  },
+  "domainRealName": "freertos_psu_cortexa53_0",
+  "useSysrootToolchain": false,
+  "applicationFlow": "EMBEDDED",
+  "template": "freertos_lwip_echo_server"
+}

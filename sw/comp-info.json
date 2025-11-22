@@ -1,0 +1,22 @@
+{
+  "components": [
+    {
+      "hasAbsoluteProjectPath": true,
+      "extraPathToUnzip": [],
+      "prevProjectPath": "/home/user/fpga/sync_daq_800MSps/sw_rtos/daq_sys",
+      "name": "daq_sys",
+      "type": "HOST",
+      "embeddedPlatform": "platform"
+    },
+    {
+      "hasAbsoluteProjectPath": true,
+      "extraPathToUnzip": [],
+      "prevProjectPath": "/home/user/fpga/sync_daq_800MSps/sw_rtos/platform",
+      "name": "platform",
+      "type": "PLATFORM",
+      "embeddedPlatform": ""
+    }
+  ],
+  "system-project": [],
+  "com.ide.version": "2025.1"
+}
